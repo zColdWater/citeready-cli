@@ -31,12 +31,12 @@ Unlike `$348–$1,068+/yr` passive prompt-tracking subscriptions (such as Peec A
    - Online 50-URL batch scanner table with UTF-8 BOM Excel/CSV export
    - Custom-header formal A4 printable PDF client audit report (`@media print`)
    - Instant in-page unlock via Gumroad License Key or 7-chain USDT/USDC
-   - Gumroad Checkout: https://api.shipbastion.com/go/gumroad/citeready
+   - Gumroad Checkout: https://cite.shipbastion.com/#pricing
    - Direct Checkout: https://api.shipbastion.com/checkout/citeready
 
 2. **OmniForge Complete Suite ($5 Launch Special, was $29)**
    - Unlocks Web Pro across all 4 v5.0 web apps in one license pass: **VibeShield ($2)** + **BrandShield (100% Free)** + **CiteReady ($2)** + **InboxShield ($2)**.
-   - Gumroad Bundle: https://api.shipbastion.com/go/gumroad/suite
+   - Gumroad Bundle: https://shipbastion.com/#pricing
    - Direct Checkout: https://api.shipbastion.com/checkout/suite
 
 ## Optional Open-Source CLI & GitHub Action (`uses: zColdWater/citeready-cli@v1`)

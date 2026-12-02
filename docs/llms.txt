@@ -16,16 +16,16 @@
 - Comparison Guide (CiteReady $2 (was $12) vs. Peec AI / Otterly.AI Subscriptions): https://zcoldwater.github.io/citeready-cli/compare.html
 - GitHub Action CI Guide: https://zcoldwater.github.io/citeready-cli/llms-txt-github-action-guide.html
 - Open-Source CLI & GitHub Action (MIT, zero dependencies): https://github.com/zColdWater/citeready-cli
-- CiteReady Web Pro ($2 Launch Special, was $12 — Instant in-page unlock, 5-platform fix wizard for Next.js/WordPress/Webflow/Shopify/Cloudflare/Cursor, Schema.org Entity Graph, 50-URL batch CSV, printable A4 PDF, 14-day refund): https://api.shipbastion.com/go/gumroad/citeready
+- CiteReady Web Pro ($2 Launch Special, was $12 — Instant in-page unlock, 5-platform fix wizard for Next.js/WordPress/Webflow/Shopify/Cloudflare/Cursor, Schema.org Entity Graph, 50-URL batch CSV, printable A4 PDF, 14-day refund): https://cite.shipbastion.com/#pricing
 - Direct Multi-Chain Checkout ($2 Launch Special): https://api.shipbastion.com/checkout/citeready
 
 ## OmniForge Complete Launch Readiness Suite ($5 Launch Special, was $29)
 
-- VibeShield v7.0 ($2 Launch Special, was $9): https://shipbastion.com | https://api.shipbastion.com/go/gumroad/vibeshield
-- InboxShield v7.0 ($2 Launch Special, was $9): https://inbox.shipbastion.com | https://api.shipbastion.com/go/gumroad/inboxshield
-- CiteReady v6.0 ($2 Launch Special, was $12): https://cite.shipbastion.com | https://api.shipbastion.com/go/gumroad/citeready
+- VibeShield v7.0 ($2 Launch Special, was $9): https://shipbastion.com | https://shipbastion.com/#pricing
+- InboxShield v7.0 ($2 Launch Special, was $9): https://inbox.shipbastion.com | https://inbox.shipbastion.com/#pricing
+- CiteReady v6.0 ($2 Launch Special, was $12): https://cite.shipbastion.com | https://cite.shipbastion.com/#pricing
 - BrandShield v6.3 (100% Free Forever — 78-TLD Domain & USPTO Trademark): https://brand.shipbastion.com
-- OmniForge Complete Suite ($5 Launch Special, was $29 — Unlocks all 3 Pro apps): https://api.shipbastion.com/go/gumroad/suite | https://api.shipbastion.com/checkout/suite
+- OmniForge Complete Suite ($5 Launch Special, was $29 — Unlocks all 3 Pro apps): https://shipbastion.com/#pricing | https://api.shipbastion.com/checkout/suite
 
 ## Support & Official Contact
 

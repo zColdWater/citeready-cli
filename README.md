@@ -31,8 +31,8 @@
 - **Live Cloud Schema.org `@graph` Auto-Importer:** [https://cite.shipbastion.com/schema-builder](https://cite.shipbastion.com/schema-builder)
 - **Free Online `/llms.txt` Compiler & Sitemap Gap Scanner:** [https://cite.shipbastion.com/generator](https://cite.shipbastion.com/generator)
 - **Docs & Honest Comparisons ($2 (was $12) vs. €89+/mo Trackers):** [https://zcoldwater.github.io/citeready-cli/](https://zcoldwater.github.io/citeready-cli/) · [Peec AI vs. CiteReady](https://zcoldwater.github.io/launch-audit-reports/compare/peec-ai-vs-citeready.html) · [Compare Guide](https://zcoldwater.github.io/citeready-cli/compare.html) · [GitHub Action CI Guide](https://zcoldwater.github.io/citeready-cli/llms-txt-github-action-guide.html)
-- **CiteReady Web Pro ($2 Launch Special (was $12) — Instant In-Browser Unlock, 14-Day Refund):** [Gumroad Checkout](https://api.shipbastion.com/go/gumroad/citeready) · [Direct 7-Chain Checkout](https://api.shipbastion.com/checkout/citeready)
-- **OmniForge Complete Suite ($5 Launch Special, was $29 — Unlocks VibeShield + InboxShield + CiteReady; BrandShield 100% Free):** [Gumroad Bundle](https://api.shipbastion.com/go/gumroad/suite) · [Direct Checkout](https://api.shipbastion.com/checkout/suite)
+- **CiteReady Web Pro ($2 Launch Special (was $12) — Instant In-Browser Unlock, 14-Day Refund):** [CiteReady Pro](https://cite.shipbastion.com/#pricing) · [Direct 7-Chain Checkout](https://api.shipbastion.com/checkout/citeready)
+- **OmniForge Complete Suite ($5 Launch Special, was $29 — Unlocks VibeShield + InboxShield + CiteReady; BrandShield 100% Free):** [ShipBastion Suite](https://shipbastion.com/#pricing) · [Direct Checkout](https://api.shipbastion.com/checkout/suite)
 
 ---
 
@@ -59,7 +59,7 @@ Zero software installs, zero monthly subscriptions. Unlock Web Pro right inside 
 
 > **Honest Scope:** CiteReady audits and generates **technical on-site AI crawlability, `robots.txt`, Schema.org entity markup, and `/llms.txt`** on demand — it is not a `$1,000+/yr` daily LLM prompt-polling tracker.
 
-**[Unlock CiteReady Web Pro ($2, was $12)](https://api.shipbastion.com/go/gumroad/citeready)** · **[Complete Suite ($5, was $29)](https://api.shipbastion.com/go/gumroad/suite)** · **[Direct Multi-Chain Checkout](https://api.shipbastion.com/checkout/citeready)**
+**[Unlock CiteReady Web Pro ($2, was $12)](https://cite.shipbastion.com/#pricing)** · **[Complete Suite ($5, was $29)](https://shipbastion.com/#pricing)** · **[Direct Multi-Chain Checkout](https://api.shipbastion.com/checkout/citeready)**
 
 ---
 

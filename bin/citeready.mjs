@@ -10,7 +10,7 @@
  * Need full-sitemap crawling (1,000+ pages), automatic llms.txt + llms-full.txt
  * compilation, Schema.org JSON-LD generator, and white-label client PDF/HTML reports?
  * Upgrade to CiteReady Pro ($19 Solo / $39 Agency — one-time download):
- *   https://api.shipbastion.com/go/gumroad/citeready
+ *   https://cite.shipbastion.com/#pricing
  *   Instant Direct Checkout: https://api.shipbastion.com/checkout/citeready
  */
 
@@ -18,7 +18,7 @@ import { appendFileSync, writeFileSync } from "node:fs";
 
 const VERSION = "1.1.0";
 const WEB_DIAGNOSTIC = "https://cite.shipbastion.com";
-const PRO_URL = "https://api.shipbastion.com/go/gumroad/citeready";
+const PRO_URL = "https://cite.shipbastion.com/#pricing";
 const DIRECT_CHECKOUT_URL = "https://api.shipbastion.com/checkout/citeready";
 const COMPARE_URL = "https://zcoldwater.github.io/citeready-cli/compare.html";
 
@@ -122,7 +122,7 @@ ${C.bold}FREE WEB DIAGNOSTIC & COMPARISON${C.reset}
 ${C.bold}UPGRADE TO CITEREADY PRO ($19 Solo / $39 Agency — One-Time Download)${C.reset}
   Auto-crawl your entire sitemap to compile spec-compliant llms.txt & llms-full.txt,
   generate validated Schema.org JSON-LD graphs, enforce multi-URL CI gates & export client reports:
-  Gumroad:      ${C.cyan}${PRO_URL}${C.reset}
+  Pricing:      ${C.cyan}${PRO_URL}${C.reset}
   Instant ZIP:  ${C.cyan}${DIRECT_CHECKOUT_URL}${C.reset}
 `);
 }
@@ -467,7 +467,7 @@ async function main() {
       `  • Multi-page sitemap crawler & automatic llms.txt + llms-full.txt compiler\n` +
       `  • Validated Schema.org JSON-LD generator + GitHub Actions CI regression gate\n` +
       `  • White-label HTML/PDF client GEO & Technical SEO audit reports\n` +
-      `  👉 Gumroad:         ${C.bold}${C.cyan}${PRO_URL}${C.reset}\n` +
+      `  👉 Pro Pricing:     ${C.bold}${C.cyan}${PRO_URL}${C.reset}\n` +
       `  ⚡ Instant ZIP:     ${C.cyan}${DIRECT_CHECKOUT_URL}${C.reset}\n` +
       `  🌐 Free Web Audit:  ${C.cyan}${WEB_DIAGNOSTIC}${C.reset}\n` +
       `${C.bold}${C.magenta}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${C.reset}\n`

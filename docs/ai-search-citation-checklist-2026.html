@@ -294,9 +294,9 @@
           <p data-i18n="ctaDesc">CiteReady Web Pro unlocks unmasked Next.js / WordPress / Webflow / Shopify / Cloudflare fixes, full Schema.org @graph exports, 50-URL batch CSV scanning, and printable A4 PDF client reports for $2 one-time (regular $12) — or unlock VibeShield + InboxShield + CiteReady together for $5 (regular $29). Backed by a 14-day refund guarantee.</p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <a id="ctaGumroadLink" class="btn btn-primary" href="https://api.shipbastion.com/go/gumroad/citeready" target="_blank" rel="noopener" data-i18n="ctaPro">Unlock CiteReady Pro ($2, was $12) &rarr;</a>
+          <a id="ctaGumroadLink" class="btn btn-primary" href="https://cite.shipbastion.com/#pricing" target="_blank" rel="noopener" data-i18n="ctaPro">Unlock CiteReady Pro ($2, was $12) &rarr;</a>
           <a id="ctaDirectLink" class="btn" href="https://api.shipbastion.com/checkout/citeready" target="_blank" rel="noopener" data-i18n="ctaDirect">Direct Checkout ($2) &rarr;</a>
-          <a class="btn" href="https://api.shipbastion.com/go/gumroad/suite" target="_blank" rel="noopener" data-i18n="ctaSuite">3-App Suite ($5, was $29) &rarr;</a>
+          <a class="btn" href="https://shipbastion.com/#pricing" target="_blank" rel="noopener" data-i18n="ctaSuite">3-App Suite ($5, was $29) &rarr;</a>
         </div>
       </div>
     </section>
@@ -341,7 +341,7 @@
       on(D, "click", function (e) {
         const a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
         const h = a ? a.href : "";
-        if (/\/(go\/gumroad|checkout)\/|gumroad\.com/i.test(h)) tr("paywall");
+        if (/(#pricing|\/checkout\/)/i.test(h)) tr("paywall");
         else if (/^https?:/.test(h) && a.origin !== L.origin) tr("outbound");
       }, true);
       return tr;
